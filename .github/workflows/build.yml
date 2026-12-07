@@ -13,9 +13,9 @@ jobs:
       - name: Set up Git repository
         uses: actions/checkout@v3
       - name: cv
-        uses: dante-ev/latex-action@latest
+        uses: dante-ev/latex-action@2026-D
         with:
-          root_file: ${{ env.FILE }}
+          root_file: ${{ env.FILE }}.tex
           working_directory: ${{ env.DIR }}
       - name: move
         run: mkdir -p github_artifacts && mv ${{ env.DIR }}/${{ env.FILE }}.pdf ./github_artifacts/
