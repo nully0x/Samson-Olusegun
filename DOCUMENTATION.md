@@ -36,19 +36,30 @@ Rules for bullets:
 - One claim per bullet. Do not repeat the same claim in two bullets within one role.
 - Keep role keywords in the bullets; the SKILLS section restates them as a keyword index.
 
+## Education entry format
+
+Education and certification entries reuse the joblong header layout without bullets: bold degree left, date right on the same line, italic school below. A blank line between entries gives normal `\parskip` spacing, same as between jobs.
+
+```latex
+\begin{tabular*}{\textwidth}[t]{@{}l@{\extracolsep{\fill}}r@{}}
+\textbf{Bachelor of Science in Economics} & Dec 2015 -- Apr 2021 \\
+\textit{Adekunle Ajasin University} &
+\end{tabular*}
+```
+
 ## Skills section
 
 The SKILLS section is a `tabularx` with a bold label column and one row per category:
 
 ```latex
-\textbf{Mobile} & Kotlin / React Native / Expo / EAS Update (OTA) / Fastlane \\
+\textbf{Mobile Delivery} & Expo / EAS Build / EAS Update (OTA) / App Store Connect / Google Play Console \\
 ```
 
 Values use slashes in this file. Keep each category on one rendered row where possible; wrapped rows are acceptable.
 
 ## Sections and order
 
-TECHNICAL EXPERIENCE, OTHER EXPERIENCE, EDUCATION, SKILLS, INTEREST, LANGUAGES, CERTIFICATE. Roles inside each section run newest first.
+PROFESSIONAL EXPERIENCE, SKILLS, EDUCATION & CERTIFICATION, LANGUAGES. Roles inside the experience section run newest first by end date.
 
 ## Build locally
 
